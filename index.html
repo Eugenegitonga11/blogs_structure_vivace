@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivace Nairobi SEO Keyword &amp; Content Plan</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600;900&display=swap" rel="stylesheet">
+<style>
+/* Same Vivace green theme as the December campaigns page. */
+:root{
+  --green:#1f4a3b; --green-2:#2f6b55; --sage:#a9bfa6; --mist:#eef3ee;
+  --cream:#f8f6f0; --gold:#c9a45c; --ink:#1d2622; --muted:#5d6b64; --line:#dfe6df;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
+a{color:var(--green-2)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(5vw,20px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Hero */
+.hero{position:relative;color:#fff;min-height:420px;display:flex;flex-direction:column;
+  background:var(--green) url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-4.webp') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,52,41,.94) 0%,rgba(31,74,59,.8) 50%,rgba(31,74,59,.4) 100%)}
+.topbar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:22px max(5vw,20px);gap:16px;flex-wrap:wrap}
+.topbar img{height:54px;width:54px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
+.topbar span{font-size:13px;opacity:.85}
+.hero-in{position:relative;z-index:2;margin-top:auto;padding:30px max(5vw,20px) 64px;max-width:820px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(40px,6.4vw,70px);line-height:1.03}
+.byline{display:inline-block;margin-top:20px;padding:8px 18px;border:1px solid rgba(255,255,255,.5);border-radius:40px;font-size:13px}
+
+/* Section index */
+.index{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.index .row{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,20px);scrollbar-width:thin}
+.index a{flex:none;font-size:13px;text-decoration:none;color:var(--green);padding:6px 14px;border-radius:30px;background:var(--mist);white-space:nowrap}
+.index a:hover{background:var(--green);color:#fff}
+
+/* Bands (intro sections) */
+.band{padding:70px 0}
+.band.alt{background:var(--mist)}
+.sec-title{font-weight:600;font-size:clamp(30px,3.6vw,42px);line-height:1.1;color:var(--green)}
+.rule{width:56px;height:3px;background:var(--gold);margin:18px 0;border-radius:2px}
+.prose p{max-width:760px;color:var(--muted);margin-bottom:16px}
+.prose p strong{color:var(--green)}
+.prose ul{list-style:none;display:grid;gap:10px;max-width:860px;margin-bottom:10px}
+.prose li{position:relative;padding-left:24px}
+.prose li::before,.card li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;border:2px solid var(--green-2)}
+.prose li strong{color:var(--green)}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 26px;font-size:15px;box-shadow:0 1px 0 var(--line)}
+th{background:var(--green);color:#fff;text-align:left;font-weight:500;padding:12px 16px;font-size:14px}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#fbfcfb}
+td:last-child{white-space:nowrap}
+.scroll{overflow-x:auto}
+
+/* Treatment sections */
+.treat{padding:70px 0;border-bottom:1px solid var(--line)}
+.treat:nth-of-type(even){background:var(--cream)}
+.head{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.head.flip .num{order:-1}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--green-2);background:var(--mist);padding:5px 14px;border-radius:30px;margin-bottom:14px}
+.copy h2{font-weight:600;font-size:clamp(28px,3.4vw,40px);line-height:1.12;color:var(--green)}
+.lead p{color:var(--muted);font-size:16px;max-width:560px}
+.num{font-weight:900;font-size:clamp(160px,24vw,300px);line-height:.85;letter-spacing:-.05em;text-align:center;color:var(--green);user-select:none}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .num{color:transparent;-webkit-background-clip:text;background-clip:text;background-size:cover;background-position:center;background-color:var(--green)}
+}
+
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:44px 0 36px}
+.tier{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.tier h3{font-size:15px;font-weight:500;color:var(--muted);margin-bottom:14px}
+.tier h3 b{display:block;font-size:20px;color:var(--green);font-weight:600}
+.t1{border-top:4px solid var(--green)}
+.t2{border-top:4px solid var(--sage)}
+.t3{border-top:4px solid var(--gold)}
+.chiprow{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.chiprow:last-child{border-bottom:0}
+.chiprow span{font-size:13.5px;padding:4px 11px;border-radius:20px;background:var(--mist);color:var(--green)}
+.t2 .chiprow span{background:#f3f6f2;color:var(--ink)}
+.faq{list-style:none;display:grid;gap:8px}
+.faq li{display:flex;gap:10px;font-size:14.5px;align-items:flex-start}
+.faq .q{flex:none;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;margin-top:2px}
+
+.content h3{font-size:18px;color:var(--green);font-weight:600;margin-bottom:6px}
+.note{background:var(--mist);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 12px 12px 0;color:var(--ink);font-size:15px;max-width:860px}
+
+/* Publishing order */
+.lead{max-width:760px}
+p.lead{color:var(--muted)}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:34px 0}
+.month{background:#fff;border-radius:18px;padding:22px;position:relative;border:1px solid var(--line)}
+.mnum{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:600;font-size:14px;margin-bottom:12px}
+.month h3{font-size:16px;color:var(--green);margin-bottom:6px;line-height:1.3}
+.month p{font-size:14.5px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border-radius:18px;padding:24px;border:1px solid var(--line)}
+.card.gold{border-top:4px solid var(--gold)}
+.card h3{font-size:17px;color:var(--green);margin-bottom:12px}
+.card ul{list-style:none;display:grid;gap:10px}
+.card li{position:relative;padding-left:24px;font-size:15px}
+
+footer{background:var(--green);color:#dfe9e2;padding:40px max(5vw,20px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:0}
+
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .tiers{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .head{grid-template-columns:1fr;gap:10px}
+  .head .num,.head.flip .num{order:-1;font-size:clamp(140px,46vw,220px)}
+  .timeline,.two{grid-template-columns:1fr}
+  table{font-size:14px}
+  th,td{padding:10px 12px}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="topbar">
+    <img src="https://www.vivace.co.ke/wp-content/uploads/2026/10/cropped-Vivace-Logo-300-x-300-px.png" alt="Vivace Dermatology &amp; Wellness Center">
+    <span>Parklands · Riverside · Nairobi</span>
+  </div>
+  <div class="hero-in">
+    <h1>Vivace Nairobi SEO Keyword &amp; Content Plan</h1>
+    <span class="byline">Dec 1, 2026 · Eugene Gitonga</span>
+  </div>
+</header>
+
+<nav class="index" aria-label="Sections"><div class="row"><a href="#how-to-use-this-plan">How to use this plan</a><a href="#site-and-blog-structure">Site and blog structure</a><a href="#laser-hair-removal-v-lase">1. Laser hair removal (V-Lase)</a><a href="#facials-hydrafacial-and-dp-synergist">2. Facials: HydraFacial and DP Synergist</a><a href="#microneedling-and-rf-microneedling">3. Microneedling and RF microneedling</a><a href="#acne-acne-scars-and-hyperpigmentation-dermatology">4. Acne, acne scars and hyperpigmentation (dermatology)</a><a href="#anti-wrinkle-injections-botulinum-and-skin-boosters">5. Anti-wrinkle injections (Botulinum) and skin boosters</a><a href="#dermal-fillers">6. Dermal fillers</a><a href="#prp-therapy-hair-loss-and-skin">7. PRP therapy (hair loss and skin)</a><a href="#body-sculpting-v-shape-onda-coolwaves-sculptix-wonder">8. Body sculpting (V-Shape, Onda Coolwaves, Sculptix, Wonder)</a><a href="#medical-weight-loss-v-slender-glp-1-programme-and-allurion-balloon">9. Medical weight loss: V-Slender, GLP-1 programme and Allurion balloon</a><a href="#monalisa-touch-women-s-wellness">10. MonaLisa Touch (women&#x27;s wellness)</a><a href="#dental-teeth-whitening-veneers-starlynr-clear-aligners">11. Dental: teeth whitening, veneers, Starlynr clear aligners</a><a href="#publishing-order">Publishing order</a></div></nav>
+
+<main>
+
+<section class="band" id="how-to-use-this-plan"><div class="wrap reveal prose">
+  <h2 class="sec-title">How to use this plan</h2><div class="rule"></div>
+  <p>Each treatment gets one service page that targets the high-intent keywords, plus blogs and FAQs that capture the research searches and link back to it. Nairobi searchers mostly add "Nairobi", "Kenya", "near me" or "price/cost" to their queries, so every tier below is built around those modifiers.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>What the searcher wants</th>
+<th>Where the keyword goes</th>
+<th>Main signal to win</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Primary seed &amp; transactional</td>
+<td>To book or compare clinics now</td>
+<td>The service page title, H1, first paragraph and URL; Google Ads</td>
+<td>Price range, location, booking button, Google reviews</td>
+</tr>
+<tr>
+<td>2. Symptom &amp; problem-aware</td>
+<td>A fix for a problem they can name</td>
+<td>Educational blog posts and condition pages</td>
+<td>A clear explanation, then the treatment as the answer</td>
+</tr>
+<tr>
+<td>3. Long-tail questions</td>
+<td>A specific answer before deciding</td>
+<td>FAQ accordions on the service page (with FAQ schema) and short blogs</td>
+<td>A direct 40–60 word answer under the question</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rules for every page</strong></p>
+<ul>
+<li>One main keyword per page. Two pages chasing the same keyword compete with each other. Keep the existing URLs (/v-lase/, /fillers/, /treatments/acne-treatment, /treatment/dental/, /treatment/v-slender/) even when a keyword list suggests a new one; a page that is renamed needs a 301 redirect from the old address.</li>
+<li>Put a price range or "from KSh …" on the service page. "Price in Kenya" and "cost in Nairobi" are among the most common Kenyan modifiers, and pages that answer them win the click.</li>
+<li>Name the branch areas (Parklands, Riverside, Westlands side) in the copy, so the page matches nearby suburbs as well as "Nairobi".</li>
+<li>Every blog links to its service page in the first 150 words and again in a closing call to action.</li>
+<li>The keywords below come from how people search for these treatments. They are not measured volumes. Before writing each page, run its Tier 1 and Tier 2 lists through Google Keyword Planner in the Vivace Ads account, set to Kenya / Nairobi, and keep the ones with real volume.</li>
+<li>Ads policy carries over to the site copy you reuse in ads: say "anti-wrinkle injections" instead of the drug brand name in ad text, and "medically supervised weight management" for V-Slender.</li>
+</ul>
+</div></section>
+
+<section class="band alt" id="site-and-blog-structure"><div class="wrap reveal prose">
+  <h2 class="sec-title">Site and blog structure</h2><div class="rule"></div>
+  <p>Each treatment works as a hub: the service page is the hub, and 4–6 blogs on the problems and questions around it are the spokes. All spokes link to the hub, and the hub links back to its best 3 spokes. This tells Google that Vivace covers the whole topic, not one page.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Page type</th>
+<th>URL pattern</th>
+<th>Example</th>
+<th>Targets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service page (hub)</td>
+<td>/treatment-name/</td>
+<td>/v-lase/</td>
+<td>Tier 1 + FAQ accordion with Tier 3</td>
+</tr>
+<tr>
+<td>Condition page</td>
+<td>/conditions/condition-name/</td>
+<td>/conditions/hyperpigmentation/</td>
+<td>Tier 2 for a problem several treatments solve</td>
+</tr>
+<tr>
+<td>Blog (spoke)</td>
+<td>/blog/keyword-phrase/</td>
+<td>/blog/laser-hair-removal-cost-nairobi/</td>
+<td>One Tier 2 or Tier 3 cluster</td>
+</tr>
+<tr>
+<td>Price guide blog</td>
+<td>/blog/treatment-price-kenya/</td>
+<td>/blog/hydrafacial-price-kenya/</td>
+<td>"price/cost Kenya" searches</td>
+</tr>
+<tr>
+<td>Comparison blog</td>
+<td>/blog/a-vs-b/</td>
+<td>/blog/microneedling-vs-rf-microneedling/</td>
+<td>"vs" and "which is better" searches</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Technical setup that carries every page</strong></p>
+<ul>
+<li><strong>Schema:</strong> MedicalClinic + LocalBusiness on the home and branch pages; MedicalProcedure on service pages; FAQPage on every FAQ accordion; Article with an author (Dr Natasha or Dr Manaal) on blogs. A named, qualified doctor as reviewer matters for health pages.</li>
+<li><strong>Google Business Profile:</strong> one profile per branch (Parklands, Riverside). Add each treatment as a Service, post the blogs as Updates, and ask happy clients to mention the treatment by name in reviews. The map pack is the top result for "near me" searches.</li>
+<li><strong>Branch pages:</strong> a Parklands page alongside the existing Riverside page, each listing the treatments on offer there with directions and parking.</li>
+<li><strong>Speed and mobile:</strong> most Nairobi searches are on phones over mobile data. Keep images in WebP, lazy-load below the fold, and aim for a Largest Contentful Paint under 2.5 seconds.</li>
+<li><strong>Before-and-after:</strong> link each service page to its filtered results on /before-and-after/, with written consent for every photo.</li>
+<li><strong>Tracking:</strong> in GA4, mark WhatsApp clicks and booking form sends as key events so you can see which blogs bring bookings.</li>
+</ul>
+</div></section>
+
+<section class="treat" id="laser-hair-removal-v-lase">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 1 of 11</span>
+        <h2><span class="sr">1. </span>Laser hair removal (V-Lase)</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>The highest-volume treatment and the first to build out. Hub page: /v-lase/. Nobody searches "V-Lase", so the page title and H1 must say "Laser Hair Removal in Nairobi" and use V-Lase as the brand name inside the copy.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/motus-pro-deka-laser-hair-removal-vivace-kenya.jpg.jpeg')" aria-hidden="true">01</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>laser hair removal Nairobi</span><span>laser hair removal Kenya</span><span>laser hair removal near me</span></div><div class="chiprow"><span>laser hair removal price in Kenya</span><span>laser hair removal cost Nairobi</span></div><div class="chiprow"><span>permanent hair removal Nairobi</span><span>best laser hair removal clinic Nairobi</span></div><div class="chiprow"><span>bikini laser hair removal Nairobi</span><span>underarm laser hair removal Nairobi</span><span>full body laser Nairobi</span></div><div class="chiprow"><span>laser hair removal for dark skin Nairobi</span><span>painless laser hair removal dark skin Nairobi</span><span>DEKA Motus AY laser clinic Kenya</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>ingrown hairs bikini area</span><span>razor bumps after shaving</span><span>dark underarms from shaving</span></div><div class="chiprow"><span>excess facial hair in women</span><span>chin hair women</span><span>chin hair removal for black women Kenya</span><span>hormonal facial hair</span></div><div class="chiprow"><span>PCOS facial hair removal Nairobi</span><span>PCOS hair growth treatment</span><span>hirsutism treatment Kenya</span></div><div class="chiprow"><span>strawberry legs</span><span>hyperpigmentation from waxing underarms and bikini</span><span>tired of shaving every day</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How many laser hair removal sessions do I need? (Answer on-page: 6–8 sessions, spaced one month apart.)</li><li><span class="q">?</span>Is laser hair removal safe for dark skin?</li><li><span class="q">?</span>Does laser hair removal hurt?</li><li><span class="q">?</span>Is laser hair removal permanent?</li><li><span class="q">?</span>Can I do laser hair removal with PCOS?</li><li><span class="q">?</span>What should I do before my first laser session?</li><li><span class="q">?</span>Can I shave between laser sessions?</li><li><span class="q">?</span>How much does laser hair removal cost in Nairobi per session?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Update the existing blog "Laser Hair Removal in Nairobi: Cost, Treatment Areas and What to Expect" with a price table per area</td>
+<td>laser hair removal price in Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Is laser hair removal safe for melanin-rich skin? Why the technology matters (Fitzpatrick skin types I–VI on Motus AY)</td>
+<td>laser hair removal dark skin</td>
+<td>1–2</td>
+</tr>
+<tr>
+<td>Excess facial hair in women: causes and lasting treatment</td>
+<td>excess facial hair women</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Managing PCOS facial hair in Nairobi: why laser beats waxing and threading</td>
+<td>PCOS hair growth treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Ingrown hairs and razor bumps: why they keep coming back</td>
+<td>ingrown hairs bikini area</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Laser vs waxing vs shaving: the real cost over 5 years</td>
+<td>laser vs waxing</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">Word the PCOS and hormonal pages as education with a doctor's review, and suggest a consultation rather than promising a cure.</p>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="facials-hydrafacial-and-dp-synergist">
+  <div class="wrap">
+    <div class="head flip reveal">
+      <div class="copy">
+        <span class="tag">Treatment 2 of 11</span>
+        <h2><span class="sr">2. </span>Facials: HydraFacial and DP Synergist</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /treatment/facial-treatments/. HydraFacial is a brand people search by name, so give it its own page at /hydrafacial/ and keep the facials page as the overview. Few people search "DP Synergist" by name, so sell it on the facials page by the result (glow, brightening) rather than the machine.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/glow-up.webp')" aria-hidden="true">02</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>HydraFacial Nairobi</span><span>HydraFacial price in Kenya</span><span>HydraFacial near me</span></div><div class="chiprow"><span>facial Nairobi</span><span>best facial in Nairobi</span><span>medical facial Nairobi</span></div><div class="chiprow"><span>deep cleansing facial Nairobi</span><span>facial for glowing skin Nairobi</span></div><div class="chiprow"><span>skin clinic Nairobi</span><span>dermatology facial Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>dull skin</span><span>uneven skin tone</span><span>blackheads on nose</span><span>large pores</span></div><div class="chiprow"><span>oily skin in Nairobi weather</span><span>dry skin treatment</span></div><div class="chiprow"><span>how to get glowing skin fast</span><span>skin prep before wedding</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How often should I get a HydraFacial?</li><li><span class="q">?</span>Is HydraFacial good for dark skin?</li><li><span class="q">?</span>How much is a HydraFacial in Nairobi?</li><li><span class="q">?</span>What is the difference between a HydraFacial and a normal facial?</li><li><span class="q">?</span>How long before my wedding should I get a facial?</li><li><span class="q">?</span>Is there any downtime after a HydraFacial?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HydraFacial price in Kenya: what you pay for and why</td>
+<td>HydraFacial price Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>HydraFacial vs regular facial: which one does your skin need?</td>
+<td>HydraFacial vs facial</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Bridal skin prep timeline: 3 months to the wedding</td>
+<td>skin prep before wedding</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Blackheads and large pores: what actually clears them</td>
+<td>blackheads on nose</td>
+<td>2</td>
+</tr>
+<tr>
+<td>How to keep skin glowing in Nairobi's sun and dust</td>
+<td>glowing skin tips Nairobi</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="microneedling-and-rf-microneedling">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 3 of 11</span>
+        <h2><span class="sr">3. </span>Microneedling and RF microneedling</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hubs: /microneedling/ and /rf-microneedling/. Keep them as two pages: people search them separately and compare them. Each page targets its own name, and one comparison blog captures the "vs" searches so the two pages don't compete.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/RF-Microneedling-Treatment-at-Vivace.jpeg')" aria-hidden="true">03</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>microneedling Nairobi</span><span>microneedling price in Kenya</span><span>microneedling near me</span></div><div class="chiprow"><span>RF microneedling Nairobi</span><span>RF microneedling cost Kenya</span><span>Morpheus8 Nairobi (only if that is the device)</span></div><div class="chiprow"><span>microneedling for acne scars Nairobi</span><span>collagen induction therapy Kenya</span></div><div class="chiprow"><span>skin tightening Nairobi</span><span>non-surgical facelift Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>acne scars</span><span>ice pick scars</span><span>large open pores</span></div><div class="chiprow"><span>stretch marks on thighs / stomach</span><span>stretch marks after pregnancy</span></div><div class="chiprow"><span>sagging skin on face</span><span>fine lines in your 30s</span><span>crepey neck skin</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How many microneedling sessions do I need for acne scars?</li><li><span class="q">?</span>Is microneedling safe for dark skin? Can it cause hyperpigmentation?</li><li><span class="q">?</span>What is the downtime after RF microneedling?</li><li><span class="q">?</span>Microneedling or RF microneedling: which is better for me?</li><li><span class="q">?</span>Does microneedling work on stretch marks?</li><li><span class="q">?</span>When will I see results from microneedling?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Update the existing blog "RF Microneedling in Kenya: Benefits, Cost &amp; Black November", removing the November offer</td>
+<td>RF microneedling Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Microneedling vs RF microneedling: which clears deep acne scars faster?</td>
+<td>microneedling vs RF microneedling</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Acne scar types and which treatment fits each</td>
+<td>acne scar treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Stretch marks: can they really fade?</td>
+<td>stretch marks treatment Kenya</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Skin tightening without surgery: what works in your 30s and 40s</td>
+<td>skin tightening Nairobi</td>
+<td>1–2</td>
+</tr>
+</tbody>
+</table></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="acne-acne-scars-and-hyperpigmentation-dermatology">
+  <div class="wrap">
+    <div class="head flip reveal">
+      <div class="copy">
+        <span class="tag">Treatment 4 of 11</span>
+        <h2><span class="sr">4. </span>Acne, acne scars and hyperpigmentation (dermatology)</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>This is the biggest problem-aware topic in Nairobi and the best place for Vivace's dermatologists to stand out. Hubs: /treatments/acne-treatment and /treatment/dermatology/, plus new condition pages /conditions/hyperpigmentation/ and /conditions/melasma/. Condition pages rank for the problem, then point to the treatments that fix it (peels, microneedling, laser, prescription skincare).</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/05/Lavington.webp')" aria-hidden="true">04</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>dermatologist Nairobi</span><span>skin specialist Nairobi</span><span>best dermatologist in Nairobi</span></div><div class="chiprow"><span>acne treatment Nairobi</span><span>acne clinic Nairobi</span><span>acne scar treatment Nairobi</span></div><div class="chiprow"><span>hyperpigmentation treatment Nairobi</span><span>dark spots removal Nairobi</span><span>melasma treatment Kenya</span></div><div class="chiprow"><span>chemical peel Nairobi</span><span>chemical peels safe for black skin Nairobi</span><span>dermatologist consultation fee Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>dark marks after pimples</span><span>post-inflammatory hyperpigmentation</span><span>uneven skin tone</span></div><div class="chiprow"><span>dark spots on face</span><span>dark patches on cheeks</span><span>melasma after pregnancy</span></div><div class="chiprow"><span>hormonal acne on chin and jawline</span><span>adult acne in women</span><span>deep cystic acne treatment Kenya</span><span>acne that won't go away</span></div><div class="chiprow"><span>dark inner thighs</span><span>dark underarms</span><span>dark knees and elbows</span></div><div class="chiprow"><span>skin damage from bleaching creams</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How long does it take for dark marks from pimples to fade?</li><li><span class="q">?</span>How many chemical peel or microneedling sessions do I need for dark spots? (Answer on-page: usually 3–6 sessions, confirmed at consultation.)</li><li><span class="q">?</span>What is the safest treatment for hyperpigmentation on dark skin?</li><li><span class="q">?</span>Can melasma be cured permanently?</li><li><span class="q">?</span>Why do I get acne on my chin and jawline?</li><li><span class="q">?</span>Is it safe to use skin-lightening creams for dark spots?</li><li><span class="q">?</span>How much does a dermatologist consultation cost in Nairobi?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hyperpigmentation on dark skin: causes and treatments that work</td>
+<td>hyperpigmentation treatment</td>
+<td>1–2</td>
+</tr>
+<tr>
+<td>Dark marks after pimples: how to fade them faster</td>
+<td>dark marks after pimples</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Treating stubborn melasma and dark spots on melanin-rich skin without bleaching</td>
+<td>melasma treatment Kenya</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Hormonal acne in women: chin, jawline and what helps</td>
+<td>hormonal acne women</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Dark inner thighs and underarms: safe ways to even them out</td>
+<td>dark inner thighs</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Bleaching cream damage: how a dermatologist repairs it</td>
+<td>skin damage bleaching creams</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">Keep this cluster medical and calm. "Even out" and "fade dark marks" are safer words than "lighten" or "whiten", both for trust and for Google's health content standards.</p>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="anti-wrinkle-injections-botulinum-and-skin-boosters">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 5 of 11</span>
+        <h2><span class="sr">5. </span>Anti-wrinkle injections (Botulinum) and skin boosters</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /botulinum/. People search "Botox", so use the word in organic page copy and headings where it describes the treatment. In Google Ads text use "anti-wrinkle injections", because Ads restricts prescription-drug names. Skin boosters need their own page, /skin-boosters/, since they're searched separately and suit women who want a glow rather than less movement. Vivace offers Profhilo, so name it on that page: people search the brand directly.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/botox-skin-booster-treatment-vivace-kenya.jpeg')" aria-hidden="true">05</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>Botox Nairobi</span><span>Botox price in Kenya</span><span>Botox near me</span></div><div class="chiprow"><span>anti-wrinkle injections Nairobi</span><span>wrinkle treatment Nairobi</span></div><div class="chiprow"><span>skin boosters Nairobi</span><span>Profhilo Nairobi</span><span>skin boosters Profhilo Nairobi</span><span>Profhilo price Kenya</span><span>skin booster price Kenya</span><span>Botox and dermal fillers Nairobi</span></div><div class="chiprow"><span>Botox for sweating Nairobi (hyperhidrosis)</span><span>jaw Botox / masseter Botox Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>forehead lines</span><span>frown lines between eyebrows</span><span>crow's feet</span></div><div class="chiprow"><span>fine lines in your 30s</span><span>how to prevent wrinkles</span><span>preventative Botox forehead lines Nairobi</span></div><div class="chiprow"><span>excessive underarm sweating</span><span>teeth grinding and square jaw</span></div><div class="chiprow"><span>dull, dehydrated skin (skin booster Nairobi)</span><span>tired-looking skin</span><span>crepey skin</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How long does Botox last?</li><li><span class="q">?</span>At what age should I start Botox?</li><li><span class="q">?</span>Will Botox make my face look frozen?</li><li><span class="q">?</span>What is the difference between Botox and fillers?</li><li><span class="q">?</span>What is the difference between Botox and skin boosters?</li><li><span class="q">?</span>What should I avoid after Botox?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Update the existing blog "Botox and Skin Boosters in Kenya", removing the November offer</td>
+<td>Botox Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Botox price in Kenya: units, areas and what affects cost</td>
+<td>Botox price Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Botox vs skin boosters (Profhilo): which one gives a natural rested look?</td>
+<td>Botox vs Profhilo</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Botox vs fillers: which one fixes your concern?</td>
+<td>Botox vs fillers</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Preventative Botox: is your late 20s too early?</td>
+<td>preventative Botox</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Excessive sweating: how Botox stops it for months</td>
+<td>Botox for sweating</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="dermal-fillers">
+  <div class="wrap">
+    <div class="head flip reveal">
+      <div class="copy">
+        <span class="tag">Treatment 6 of 11</span>
+        <h2><span class="sr">6. </span>Dermal fillers</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /fillers/, already the Google Ads landing page. Searches split by face area, so the hub needs a section per area (lips, cheeks, under-eyes, jawline and chin, nose), each with its own H2 using the area keyword.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/05/anti-aging.webp')" aria-hidden="true">06</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>dermal fillers Nairobi</span><span>fillers price in Kenya</span><span>fillers near me</span></div><div class="chiprow"><span>lip fillers Nairobi</span><span>lip filler price Kenya</span></div><div class="chiprow"><span>under-eye filler Nairobi</span><span>tear trough filler Kenya</span></div><div class="chiprow"><span>cheek fillers Nairobi</span><span>jawline filler Nairobi</span><span>chin filler Nairobi</span></div><div class="chiprow"><span>non-surgical nose job Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>thin lips</span><span>uneven lips</span><span>lip lines</span></div><div class="chiprow"><span>dark circles and hollow under-eyes</span><span>tired-looking eyes</span></div><div class="chiprow"><span>sunken cheeks</span><span>smile lines / nasolabial folds</span><span>weak jawline</span></div><div class="chiprow"><span>face losing volume with age</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How long do lip fillers last?</li><li><span class="q">?</span>Can fillers be dissolved if I don't like them?</li><li><span class="q">?</span>Do fillers look natural?</li><li><span class="q">?</span>Do under-eye fillers remove dark circles?</li><li><span class="q">?</span>How much do lip fillers cost in Nairobi?</li><li><span class="q">?</span>What should I avoid after fillers?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lip fillers in Nairobi: natural results, cost and aftercare</td>
+<td>lip fillers Nairobi</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Under-eye hollows and dark circles: when filler helps and when it doesn't</td>
+<td>under-eye filler</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Smile lines: fillers, skin boosters or both?</td>
+<td>smile lines treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Can fillers be reversed? What hyaluronidase does</td>
+<td>dissolve fillers</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="prp-therapy-hair-loss-and-skin">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 7 of 11</span>
+        <h2><span class="sr">7. </span>PRP therapy (hair loss and skin)</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>PRP currently sits under /treatment/dermatology/. Give it its own hub at /prp-therapy/ with two clear halves: PRP for hair loss and PRP for skin (the "vampire facial"). Hair loss is the larger search group, and for women it is mostly searched as a problem (thinning, edges), not as "PRP". Vivace also offers EXO-GROW, an exosome hair treatment; present it on the same hub alongside PRP, as the next step for hairlines that need more than PRP alone.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-2.webp')" aria-hidden="true">07</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>PRP hair treatment Nairobi</span><span>PRP for hair loss Kenya</span><span>PRP price in Kenya</span></div><div class="chiprow"><span>hair loss treatment Nairobi</span><span>hair loss clinic Nairobi</span><span>trichologist Nairobi</span><span>PRP hair loss treatment Kenya</span><span>EXO-GROW Nairobi</span><span>exosome hair treatment Kenya</span></div><div class="chiprow"><span>PRP facial Nairobi</span><span>vampire facial Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>thinning hair in women</span><span>receding edges / hairline</span><span>bald patches</span></div><div class="chiprow"><span>traction alopecia and thinning hairline treatment Kenya</span><span>traction alopecia from braids and weaves</span><span>hair loss after pregnancy</span></div><div class="chiprow"><span>hair falling out in clumps</span><span>widening parting</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>Does PRP work for receding edges?</li><li><span class="q">?</span>How many PRP sessions do I need for hair growth?</li><li><span class="q">?</span>Can traction alopecia be reversed?</li><li><span class="q">?</span>Is PRP painful?</li><li><span class="q">?</span>When will I see hair growth after PRP?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traction alopecia and hair thinning in Nairobi: how PRP and EXO-GROW restore hairlines</td>
+<td>traction alopecia treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Thinning hair in women: causes a dermatologist checks first</td>
+<td>thinning hair women</td>
+<td>2</td>
+</tr>
+<tr>
+<td>PRP for hair loss in Nairobi: sessions, cost and results timeline</td>
+<td>PRP hair treatment Nairobi</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Postpartum hair loss: what's normal and when to get help</td>
+<td>hair loss after pregnancy</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">The traction alopecia post fits Nairobi especially well, since braids, weaves and wigs are so common, and few clinics rank for it locally.</p>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="body-sculpting-v-shape-onda-coolwaves-sculptix-wonder">
+  <div class="wrap">
+    <div class="head flip reveal">
+      <div class="copy">
+        <span class="tag">Treatment 8 of 11</span>
+        <h2><span class="sr">8. </span>Body sculpting (V-Shape, Onda Coolwaves, Sculptix, Wonder)</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hubs: /treatment/body-sculpting/ and /treatment/v-shape/. Like V-Lase, nobody searches the machine names, so titles must say "Body Contouring in Nairobi" or "Non-Surgical Fat Reduction". Name the machines inside the copy. Onda Coolwaves is the exception: some people search it by name, so give it its own H2 on the hub. Make /treatment/body-sculpting/ the main hub, and keep /treatment/v-shape/ on the V-Shape package so the two pages don't compete.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/wp-content/themes/vivace-cosmetics-and-laser-cinic-hello-elementor-child/assets/images/V-shapeoffer.jpeg')" aria-hidden="true">08</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>body contouring Nairobi</span><span>body sculpting Nairobi</span><span>body contouring price Kenya</span><span>Onda Coolwaves body contouring Kenya</span></div><div class="chiprow"><span>non-surgical fat removal Nairobi</span><span>fat freezing Nairobi (only if a Vivace machine does this)</span><span>cellulite treatment Nairobi</span></div><div class="chiprow"><span>tummy tuck without surgery Nairobi</span><span>lipo alternative Kenya</span></div><div class="chiprow"><span>butt lift without surgery Nairobi</span><span>muscle toning machine Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>stubborn belly fat</span><span>stubborn belly fat after pregnancy Nairobi</span><span>mummy tummy / belly after pregnancy</span><span>love handles</span></div><div class="chiprow"><span>back fat and bra bulge</span><span>arm fat (bingo wings)</span><span>double chin fat reduction without surgery</span></div><div class="chiprow"><span>cellulite on thighs</span><span>cellulite and skin tightening treatment Kenya</span><span>loose skin after weight loss</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>How many body contouring sessions do I need?</li><li><span class="q">?</span>Is non-surgical fat removal permanent?</li><li><span class="q">?</span>Body contouring vs liposuction: which is right for me?</li><li><span class="q">?</span>Is body sculpting painful, and is there downtime?</li><li><span class="q">?</span>Can body contouring help after a C-section?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stubborn belly fat: why diet alone doesn't shift it</td>
+<td>stubborn belly fat</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Onda Coolwaves vs V-Shape: targeting stubborn postpartum belly fat without surgery</td>
+<td>belly fat after pregnancy</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Body contouring vs liposuction in Kenya: cost, risk and recovery</td>
+<td>body contouring vs liposuction</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Body contouring price in Kenya: what a full course costs</td>
+<td>body contouring price Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Cellulite: what works and what's a myth</td>
+<td>cellulite treatment Nairobi</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="medical-weight-loss-v-slender-glp-1-programme-and-allurion-balloon">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 9 of 11</span>
+        <h2><span class="sr">9. </span>Medical weight loss: V-Slender, GLP-1 programme and Allurion balloon</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /treatment/v-slender/, which stays the Google Ads landing page. The demand is real: people search for weight-loss injections and GLP-1 programmes by name. Write V-Slender around "medically supervised weight management" and "doctor-led weight loss", and keep GLP-1 and drug brand names off it, as before, so it passes Ads review. Vivace's GLP-1 programme gets its own organic-only page (for example /glp-1-weight-loss/), which ads never point to. The Allurion gastric balloon gets its own page too (for example /allurion-gastric-balloon/), because people search the brand by name. Link both from V-Slender, and have a doctor review all three.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/wp-content/uploads/2026/07/image-3.webp')" aria-hidden="true">09</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>weight loss clinic Nairobi</span><span>medical weight loss Nairobi</span><span>weight management clinic Nairobi</span></div><div class="chiprow"><span>doctor-supervised weight loss Kenya</span><span>weight loss programme Nairobi</span></div><div class="chiprow"><span>weight loss injections Nairobi</span><span>GLP-1 weight loss program Kenya (both content only, not in Ads)</span><span>weight loss doctor near me</span></div><div class="chiprow"><span>Allurion gastric balloon Nairobi</span><span>Allurion balloon price Kenya</span><span>V-Slender Vivace (brand searches once the campaign runs)</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>can't lose weight no matter what</span><span>weight gain after 30 / after pregnancy</span></div><div class="chiprow"><span>PCOS weight loss</span><span>doctor supervised weight loss for PCOS</span><span>slow metabolism</span><span>weight loss plateau</span></div><div class="chiprow"><span>belly fat in women over 35</span><span>losing weight before a wedding</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>What happens at a medical weight loss consultation?</li><li><span class="q">?</span>How much weight can I safely lose in a month?</li><li><span class="q">?</span>How much weight can I lose with the Allurion balloon or GLP-1 therapy? (Answer with figures from Vivace's doctors, not the brands' marketing.)</li><li><span class="q">?</span>Are weight loss injections safe, and who should not use them?</li><li><span class="q">?</span>What happens when I stop a medical weight loss programme?</li><li><span class="q">?</span>How is V-Slender different from going to the gym?</li><li><span class="q">?</span>Can V-Slender be combined with body sculpting?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medical weight loss in Nairobi: how doctor-supervised GLP-1 programmes work</td>
+<td>GLP-1 weight loss program Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Allurion gastric balloon in Nairobi: how it works, who it suits and what to expect</td>
+<td>Allurion gastric balloon Nairobi</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Weight loss plateau: why the scale stops moving</td>
+<td>weight loss plateau</td>
+<td>2</td>
+</tr>
+<tr>
+<td>PCOS and weight: why it's harder and what helps</td>
+<td>PCOS weight loss</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Weight loss vs body contouring: which do you need first?</td>
+<td>weight loss vs body contouring</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Safe weight loss injections in Kenya: questions to ask any clinic</td>
+<td>weight loss injections Kenya</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">The GLP-1 and injections blogs are organic-only: don't point Ads at it, and have a doctor review it before it goes live.</p>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="monalisa-touch-women-s-wellness">
+  <div class="wrap">
+    <div class="head flip reveal">
+      <div class="copy">
+        <span class="tag">Treatment 10 of 11</span>
+        <h2><span class="sr">10. </span>MonaLisa Touch (women&#x27;s wellness)</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /monalisa-touch/. Almost all the demand here is symptom searches, not the brand name. That is the same pattern the Women Wellness ads ran into in November. So the blogs carry this treatment: each one names a symptom plainly, explains it medically, and presents MonaLisa Touch as one option after a gynaecology-style consultation. Keep the tone clinical and discreet, and write CO2 as plain "CO2". Link the existing MonaLisa Touch blog tightly to this page, and back.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/monalisa-touch-fractional-co2-laser-vivace-nairobi.jpeg')" aria-hidden="true">10</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>MonaLisa Touch treatment Nairobi</span><span>MonaLisa Touch Kenya price</span><span>non-hormonal menopause treatment Nairobi</span></div><div class="chiprow"><span>vaginal rejuvenation Nairobi</span><span>vaginal laser treatment Kenya</span><span>vaginal dryness laser treatment Kenya</span><span>vulvovaginal laser clinic Riverside / Parklands</span></div><div class="chiprow"><span>CO2 laser for vaginal dryness Nairobi</span><span>women's wellness clinic Nairobi</span></div><div class="chiprow"><span>menopause clinic Nairobi</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>vaginal dryness</span><span>postpartum vaginal dryness</span><span>painful intercourse after menopause</span><span>dyspareunia relief Kenya</span></div><div class="chiprow"><span>menopause symptoms treatment Nairobi</span><span>vaginal atrophy</span></div><div class="chiprow"><span>leaking urine when sneezing or laughing (stress urinary incontinence)</span><span>mild stress urinary incontinence laser Nairobi</span></div><div class="chiprow"><span>vaginal laxity after childbirth</span><span>recurrent discomfort after menopause</span><span>recurrent UTIs after menopause</span><span>lichen sclerosus laser treatment Kenya (these last two only if Vivace's doctors confirm they treat them and approve the wording)</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>Is MonaLisa Touch painful?</li><li><span class="q">?</span>How many MonaLisa Touch sessions are needed and is there downtime? (Answer on-page: 3 sessions of about 5–20 minutes each; say "minimal downtime" rather than "zero", since patients usually avoid intercourse for a few days.)</li><li><span class="q">?</span>Can MonaLisa Touch help with leaking urine?</li><li><span class="q">?</span>Is MonaLisa Touch safe after breast cancer or for women who can't use hormones?</li><li><span class="q">?</span>How soon after childbirth can I have MonaLisa Touch?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Update the existing blog "MonaLisa Touch in Kenya: Understanding Fractional CO₂ Laser Treatment" to plain CO2</td>
+<td>MonaLisa Touch Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Vaginal dryness after childbirth: non-hormonal recovery options in Nairobi</td>
+<td>postpartum vaginal dryness</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Can you treat menopause discomfort without HRT or estrogen creams?</td>
+<td>non-hormonal menopause treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Leaking when you laugh or sneeze: is it normal after childbirth?</td>
+<td>stress urinary incontinence women</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">The breast cancer and hormone answers must come from Vivace's doctors. Get their wording before publishing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="treat" id="dental-teeth-whitening-veneers-starlynr-clear-aligners">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="copy">
+        <span class="tag">Treatment 11 of 11</span>
+        <h2><span class="sr">11. </span>Dental: teeth whitening, veneers, Starlynr clear aligners</h2>
+        <div class="rule"></div>
+        <div class="lead"><p>Hub page: /treatment/dental/, with sub-pages /teeth-whitening/, /veneers/ and /clear-aligners/. The dental ads are paused, and the plan is to win dental traffic through blogs instead, so this cluster needs the most posts. Dental search in Nairobi is very price-led ("cost of veneers in Kenya"), so every sub-page needs a price range.</p></div>
+      </div>
+      <div class="num" style="background-image:url('https://www.vivace.co.ke/blog/wp-content/uploads/2026/11/professional-teeth-whitening-vivace-riverside-kenya.jpeg')" aria-hidden="true">11</div>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier t1"><h3><b>Tier 1:</b> seed and transactional</h3><div class="chiprow"><span>dentist Nairobi</span><span>dental clinic Riverside / Westlands</span><span>dentist near me</span></div><div class="chiprow"><span>teeth whitening Nairobi</span><span>teeth whitening price in Kenya</span></div><div class="chiprow"><span>veneers Nairobi</span><span>cost of veneers in Kenya</span><span>composite vs porcelain veneers price</span></div><div class="chiprow"><span>clear aligners Nairobi</span><span>invisible braces Kenya</span><span>braces price in Kenya</span></div><div class="chiprow"><span>teeth cleaning Nairobi</span><span>scaling and polishing price Kenya</span></div></div>
+      <div class="tier t2"><h3><b>Tier 2:</b> symptom and problem-aware</h3><div class="chiprow"><span>yellow teeth</span><span>stained teeth from tea and coffee</span><span>brown teeth from fluorosis</span></div><div class="chiprow"><span>gap between front teeth</span><span>crooked teeth in adults</span><span>chipped front tooth</span></div><div class="chiprow"><span>bad breath that won't go away</span><span>bleeding gums when brushing</span></div><div class="chiprow"><span>sensitive teeth</span></div></div>
+      <div class="tier t3"><h3><b>Tier 3:</b> long-tail questions (FAQ accordion)</h3><ul class="faq"><li><span class="q">?</span>Does teeth whitening damage enamel?</li><li><span class="q">?</span>Can whitening remove fluorosis stains?</li><li><span class="q">?</span>How long do veneers last?</li><li><span class="q">?</span>Are clear aligners as effective as braces?</li><li><span class="q">?</span>How long does clear aligner treatment take?</li><li><span class="q">?</span>How often should I get my teeth cleaned?</li></ul></div>
+    </div>
+    <div class="content reveal">
+      <h3>Content to create</h3>
+      <div class="scroll"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Main keyword</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Existing blogs on cleaning, whitening and aligners vs braces: remove the November offers and add price ranges</td>
+<td>teeth whitening price Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Fluorosis (brown teeth) in Kenya: whitening, veneers or bonding?</td>
+<td>brown teeth fluorosis treatment</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Cost of veneers in Kenya: composite vs porcelain</td>
+<td>cost of veneers Kenya</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Gap between front teeth: aligners, bonding or veneers</td>
+<td>gap between front teeth</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Bleeding gums: what they mean and when to see a dentist</td>
+<td>bleeding gums</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Yellow teeth: causes and how professional whitening differs from kits</td>
+<td>yellow teeth</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="note">Fluorosis staining is common in parts of Kenya and few clinics write about it well, so that post has a good chance of ranking.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="publishing-order"><div class="wrap reveal">
+  <h2 class="sec-title">Publishing order</h2><div class="rule"></div>
+  <p class="lead">At about 2 posts a week, the full plan (around 60 pages) takes roughly six months. The order puts the biggest search demand first and lines each month up with the festive campaigns, so the posts support the ads that are running.</p>
+  <ol class="timeline"><li class="month"><span class="mnum">1.</span><h3><strong>December (Festive Glow-Up and Holiday Smooth &amp; Sculpted):</strong></h3><p>fix the service pages first, with titles, H1s, price ranges, FAQ accordions with schema, and the November offers taken out of existing blogs. Then publish the laser price update, laser for dark skin, the HydraFacial price guide and bridal skin prep.</p></li><li class="month"><span class="mnum">2.</span><h3><strong>January (Your 2027 Reset):</strong></h3><p>medical weight loss in Nairobi (GLP-1 programmes), the Allurion balloon page, Onda Coolwaves vs V-Shape, stubborn belly fat, body contouring vs liposuction, hyperpigmentation on dark skin, dark marks after pimples, and the hyperpigmentation condition page.</p></li><li class="month"><span class="mnum">3.</span><h3><strong>February:</strong></h3><p>acne scar types, microneedling vs RF microneedling, hormonal acne, the Botox price guide, and Botox vs skin boosters (Profhilo).</p></li><li class="month"><span class="mnum">4.</span><h3><strong>March:</strong></h3><p>traction alopecia (PRP and EXO-GROW), thinning hair in women, the PRP hub, and lip fillers.</p></li><li class="month"><span class="mnum">5.</span><h3><strong>April:</strong></h3><p>the dental cluster (fluorosis, cost of veneers, gap teeth, yellow teeth), plus the teeth whitening and veneers sub-pages.</p></li><li class="month"><span class="mnum">6.</span><h3><strong>May:</strong></h3><p>the MonaLisa Touch cluster (vaginal dryness, menopause, incontinence), melasma, and the remaining Tier 3 posts.</p></li></ol>
+  <div class="two">
+    <div class="card"><h3>Each month, check:</h3><ul>
+<li>Search Console: queries where a page ranks 8–20. Add that exact query as an H2 or FAQ on the page; these are the fastest wins.</li>
+<li>GA4: which blogs lead to WhatsApp clicks and booking forms. Write more posts like those.</li>
+<li>Google Business Profile: new reviews that name a treatment, and one post a week per branch.</li>
+</ul></div>
+    <div class="card gold"><h3>Open questions for Vivace</h3><ul>
+<li>Price ranges the clinic is willing to publish for each treatment.</li>
+<li>Which doctor reviews and signs each cluster (dermatology, dental, women's wellness).</li>
+<li>Exact device names (RF microneedling device, any fat-freezing machine), so the keywords match what Vivace actually offers. Also: whether the doctors treat recurrent UTIs and lichen sclerosus with MonaLisa Touch, and which Allurion and GLP-1 weight-loss figures they are comfortable publishing.</li>
+</ul></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Vivace Dermatology &amp; Wellness Center</span>
+  <span>Prepared by Codepie</span>
+</div></footer>
+
+<script>
+{
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); }
+  else {
+    const io = new IntersectionObserver(en => en.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.08 });
+    els.forEach(e => io.observe(e));
+  }
+}
+</script>
+</body>
+</html>
